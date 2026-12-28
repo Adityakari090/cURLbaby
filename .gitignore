@@ -1,0 +1,6 @@
+curlbaby/target/
+curlbaby/lib/*.jar
+client/lib
+backup
+*.class
+.DS_Store
