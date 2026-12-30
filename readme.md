@@ -1,4 +1,4 @@
-# cUrlBaby 🍼
+# URL 
 
 > **API Testing from the Command Line** - Making HTTP requests as simple as child's play!
 
