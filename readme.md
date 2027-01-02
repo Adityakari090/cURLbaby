@@ -229,7 +229,7 @@ Example: Adding a `PATCH` command
 
 ### Database Schema
 
-cUrlBaby uses SQLite for persistence:
+Url uses SQLite for persistence:
 
 ```sql
 -- API Groups
